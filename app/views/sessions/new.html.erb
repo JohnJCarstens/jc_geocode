@@ -1,0 +1,8 @@
+<%= form_with url: session_path do |form| %>
+  <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", placeholder: t("session.new.placeholder.email"), value: params[:email_address] %><br>
+  <%= form.password_field :password, required: true, autocomplete: "current-password", placeholder: t("session.new.placeholder.password"), maxlength: 72 %><br>
+  <%= form.submit t("session.new.signin_button") %>
+<% end %>
+<br>
+
+<%= link_to t("session.new.forgot_password"), new_password_path %>

@@ -1,0 +1,39 @@
+<h1><%= t("user.new.title") %></h1>
+
+<%= form_with model: @user do |form| %>
+  <div>
+    <%= form.label :email_address %>
+    <%= form.email_field :email_address %>
+  </div>
+
+  <div>
+    <%= form.label :password %>
+    <%= form.password_field :password %>
+  </div>
+
+  <div>
+      <%= form.label :password_confirmation %>
+      <%= form.password_field :password_confirmation %>
+  </div>
+
+  <%= form.fields_for :address do |address_form| %>
+    <div>
+      <%= address_form.label :street %>
+      <%= address_form.text_field :street %>
+    </div>
+
+    <div>
+      <%= address_form.label :city %>
+      <%= address_form.text_field :city %>
+    </div>
+
+    <div>
+      <%= address_form.label :zip %>
+      <%= address_form.text_field :zip %>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.submit "Sign Up" %>
+  </div>
+<% end %>

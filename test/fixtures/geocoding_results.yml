@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  address: two
+  latitude: 9.99
+  longitude: 9.99
+  formatted_address: MyString
+  country: MyString
+  state: MyString
+
+pending:
+  address: one
+  status: pending

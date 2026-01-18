@@ -1,0 +1,16 @@
+<section>
+  <% if lat.present? && lng.present? %>
+    <%# Create a small bounding box around the point %>
+    <% delta = 0.002 %>
+    <% bbox = "#{lng - delta},#{lat - delta},#{lng + delta},#{lat + delta}" %>
+    <% map_url = "https://www.openstreetmap.org/export/embed.html?bbox=#{bbox}&layer=mapnik&marker=#{lat},#{lng}" %>
+    <iframe
+      width="425"
+      height="350"
+      src="<%= map_url %>"
+      style="border: 1px solid black">
+    </iframe>
+  <% else %>
+    <p>Map not available - location not geocoded yet.</p>
+  <% end %>
+</section>

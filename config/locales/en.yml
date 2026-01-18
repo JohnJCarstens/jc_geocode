@@ -1,0 +1,98 @@
+# Files in the config/locales directory are used for internationalization and
+# are automatically loaded by Rails. If you want to use locales other than
+# English, add the necessary files in this directory.
+#
+# To use the locales, use `I18n.t`:
+#
+#     I18n.t "hello"
+#
+# In views, this is aliased to just `t`:
+#
+#     <%= t("hello") %>
+#
+# To use a different locale, set it with `I18n.locale`:
+#
+#     I18n.locale = :es
+#
+# This would use the information in config/locales/es.yml.
+#
+# To learn more about the API, please read the Rails Internationalization guide
+# at https://guides.rubyonrails.org/i18n.html.
+#
+# Be aware that YAML interprets the following case-insensitive strings as
+# booleans: `true`, `false`, `on`, `off`, `yes`, `no`. Therefore, these strings
+# must be quoted to be interpreted as strings. For example:
+#
+#     en:
+#       "yes": yup
+#       enabled: "ON"
+
+en:
+  header:
+    signin: "Sign In"
+    signout: "Sign Out"
+    signup: "Sign Up"
+
+  user:
+    account_information: "Account Information"
+    email: "Email"
+    membersince: "Member since"
+    address: 
+      address: "Address"
+      edit_address: "Edit Address"
+    geocoding_information: 
+      geocoding_information: "Geocoding Information"
+      latitude: "Latitude"
+      longitude: "Longitude"
+      formatted_address: "Formatted Address"
+      country: "Country"
+      state: "State"
+    geocoding:
+      in_progress: "Geocoding is currently in progress for this address. Please check back later."
+      failed: "Geocoding failed for this address. Please try again later."
+      not_geocoded: "This address has not been geocoded yet."
+    new:
+      title: "Create new account"
+      signup_button: "Sign Up"
+    messages:
+      account_created: "Account created successfully. Please sign in."
+      already_signed_in: "You are already signed in."
+
+  address:
+    edit:
+      title: "Edit Address"
+      save_button: "Save"
+    messages:
+      updated: "Address was successfully updated."
+      geocoding_job_queued: "Geocoding job has been queued."
+      unauthorized: "You are not authorized to access this address."
+
+  session:
+    new:
+      placeholder:
+        email: "Enter your email address"
+        password: "Enter your password"
+      signin_button: "Sign In"
+      forgot_password: "Forgot password?"
+    messages:
+      invalid_credentials: "Invalid email or password. Please try again."
+      try_again: "Try again later"
+
+  passwords:
+    messages:
+      try_again: "Try again later"
+      reset_sent: "Password reset instructions sent (if user with that email address exists)."
+      password_reset: "Password has been reset."
+      password_no_match: "Passwords did not match."
+      password_reset_link_invalid: "Password reset link is invalid or has expired."
+
+  helpers:
+    label:
+      address:
+        street: "Street"
+        city: "City"
+        zip: "Zip"
+      user:
+        email_address: "Email address"
+        password: "Password"
+        password_confirmation: "Password confirmation"
