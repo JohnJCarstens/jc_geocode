@@ -83,7 +83,7 @@ class AddressesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should prevent unauthorized access to another user's address" do
-    other_user_address = addresses(:three) 
+    other_user_address = addresses(:three)
 
     get edit_address_path(other_user_address)
     assert_redirected_to root_path(locale: I18n.locale)

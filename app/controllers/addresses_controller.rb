@@ -1,5 +1,5 @@
 class AddressesController < ApplicationController
-  before_action :set_address, only: [:edit, :update, :geocode]
+  before_action :set_address, only: [ :edit, :update, :geocode ]
 
   def edit
   end
