@@ -1,0 +1,12 @@
+
+<section>
+  <% flash.each do |key, message| %>
+    <% if key == "alert" %>
+      <%= tag.div(message, style: "color:red") %>
+    <% elsif key == "notice" %>
+      <%= tag.div(message, style: "color:green") %>
+    <% else %>
+      <%= tag.div(message, style: "color:black") %>
+    <% end %>
+  <% end %>
+</section>

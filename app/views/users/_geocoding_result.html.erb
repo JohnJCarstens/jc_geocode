@@ -1,0 +1,26 @@
+<section>
+  <% if address.geocoding_in_progress? %>
+    <div>
+      <p>Geocoding is currently in progress for this address. Please check back later.</p>
+    </div>
+  <% elsif address.geocoded? %>
+    <h2>Geocoding Information</h2>
+    <ul style="list-style-type: none;">
+      <li><strong><%= t "user.geocoding_information.latitude" %>:</strong> <%= address.geocoding_result.latitude %></li>
+      <li><strong><%= t "user.geocoding_information.longitude" %>:</strong> <%= address.geocoding_result.longitude %></li>
+      <li><strong><%= t "user.geocoding_information.formatted_address" %>:</strong> <%= address.geocoding_result.formatted_address %></li>
+      <li><strong><%= t "user.geocoding_information.country" %>:</strong> <%= address.geocoding_result.country %></li>
+      <li><strong><%= t "user.geocoding_information.state" %>:</strong> <%= address.geocoding_result.state %></li>
+    </ul>
+    <h5>Powered by <a href=" https://www.esri.com">Esri</a></h5>
+    <%= render partial: 'users/map', locals: { lat: address.geocoding_result.latitude, lng: address.geocoding_result.longitude } %>
+  <% elsif address.geocoding_failed? %>
+    <div>
+      <p><%= t "user.geocoding.failed" %></p>
+    </div>
+  <% else %>
+    <div>
+      <p><%= t "user.geocoding.not_geocoded" %></p>
+    </div>
+  <% end %>
+</section>

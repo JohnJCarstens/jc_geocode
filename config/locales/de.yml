@@ -1,0 +1,69 @@
+de:
+  header:
+    signin: "Anmelden"
+    signout: "Abmelden"
+    signup: "Registrieren"
+
+  user:
+    account_information: "Kontoinformationen"
+    email: "E-Mail"
+    membersince: "Mitglied seit"
+    address: 
+      address: "Adresse"
+      edit_address: "Adresse bearbeiten"
+    geocoding_information: 
+      geocoding_information: "Geocoding Information"
+      latitude: "Breitengrad"
+      longitude: "Längengrad"
+      formatted_address: "Formatierte Adresse"
+      country: "Land"
+      state: "Bundesland"
+    geocoding:
+      in_progress: "Geocoding wird für diese Adresse gerade durchgeführt. Bitte später erneut prüfen."
+      failed: "Geocoding für diese Adresse fehlgeschlagen. Bitte später erneut versuchen."
+      not_geocoded: "Diese Adresse wurde noch nicht geocodiert."
+    new:
+      title: "Neues Konto erstellen"
+      signup_button: "Registrieren"
+    messages:
+      account_created: "Konto erfolgreich erstellt. Bitte melden Sie sich an."
+      already_signed_in: "Sie sind bereits angemeldet."
+
+  address:
+    edit:
+      title: "Adresse bearbeiten"
+      save_button: "Speichern"
+    messages:
+      updated: "Adresse wurde erfolgreich aktualisiert."
+      geocoding_job_queued: "Geocoding job wurde in die Warteschlange gestellt."
+      unauthorized: "Sie sind nicht berechtigt, auf diese Adresse zuzugreifen."
+
+  session:
+    new:
+      placeholder:
+        email: "Bitte geben Sie Ihre E-Mail-Adresse ein"
+        password: "Bitte geben Sie Ihr Passwort ein"
+      signin_button: "Anmelden"
+      forgot_password: "Passwort vergessen?"
+    messages:
+      invalid_credentials: "Ungültige E-Mail-Adresse oder Passwort. Bitte versuchen Sie es erneut."
+      try_again: "Versuchen Sie es später erneut."
+
+  passwords:
+    messages:
+      try_again: "Versuchen Sie es später erneut."
+      reset_sent: "Anweisungen zum Zurücksetzen des Passworts wurden gesendet (falls ein Benutzer mit dieser E-Mail-Adresse existiert)."
+      password_reset: "Das Passwort wurde zurückgesetzt."
+      password_no_match: "Die Passwörter stimmen nicht überein."
+      password_reset_link_invalid: "Der Link zum Zurücksetzen des Passworts ist ungültig oder abgelaufen."
+
+  helpers:
+    label:
+      address:
+        street: "Straße"
+        city: "Stadt"
+        zip: "PLZ"
+      user:
+        email_address: "E-Mail-Adresse"
+        password: "Passwort"
+        password_confirmation: "Passwort bestätigen"

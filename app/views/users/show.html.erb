@@ -1,0 +1,49 @@
+<%= turbo_stream_from "user_#{@user.id}" %>
+
+<header>
+  <h1><%= @user.email_address %></h1>
+</header>
+
+<main>
+  <section>
+    <h2><%= t "user.account_information" %></h2>
+    <ul style="list-style-type: none;">
+      <li>
+        <strong><%= t "user.email" %>:</strong> <%= @user.email_address %>
+      </li>
+      <li>
+        <strong><%= t "user.membersince" %>:</strong> <%= @user.created_at.strftime("%B %d, %Y") %>
+      </li>
+    </ul>
+  </section>
+
+  <% if @user.address.present? %>
+    <section>
+      <h2><%= t "user.address.address" %></h2>
+      <div>
+        <ul style="list-style-type: none;">
+          <li>
+            <%= @user.address.street %>
+          </li>
+          <li>
+            <%= @user.address.city %>, <%= @user.address.zip %>
+          </li>
+        </ul>
+        <%= link_to t("user.address.edit_address"), edit_address_path(@user.address) %>
+      </div>
+    </section>
+
+    <%= turbo_frame_tag "address_#{@user.address.id}_geocoding" do %>
+      <%= render partial: 'geocoding_result', locals: { address: @user.address } %>
+      <% unless @user.address.geocoding_in_progress? or @user.address.geocoded? %>
+        <section>
+          <%= link_to t("user.geocoding_information.geocode_address"), geocode_address_path(@user.address), 
+                        class: "btn btn-primary",
+                        data: { turbo_method: :post } %>
+        </section>
+      <% end %>
+    <% end %>
+
+  <% end %>
+
+</main>
