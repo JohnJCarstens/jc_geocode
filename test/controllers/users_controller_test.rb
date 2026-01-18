@@ -35,7 +35,7 @@ class UsersControllerTest < ActionDispatch::IntegrationTest
     end
 
     assert_redirected_to root_path(locale: I18n.locale)
-    assert_equal "Account created successfully.", flash[:notice]
+    assert_equal "Account created successfully. Please sign in.", flash[:notice]
   end
 
   test "should not create user with invalid params" do

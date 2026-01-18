@@ -14,7 +14,7 @@ class UsersController < ApplicationController
   def create
     @user = User.new(user_params)
     if @user.save
-      redirect_to root_path, notice: t("users.messages.account_created")
+      redirect_to root_path, notice: t("user.messages.account_created")
     else
       flash.now[:alert] = @user.errors.full_messages.to_sentence
       render :new, status: :unprocessable_entity
@@ -29,6 +29,6 @@ class UsersController < ApplicationController
     end
 
     def redirect_if_authenticated
-      redirect_to root_path, alert: t("users.messages.already_signed_in") if authenticated?
+      redirect_to root_path, alert: t("user.messages.already_signed_in") if authenticated?
     end
 end
