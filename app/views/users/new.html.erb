@@ -33,6 +33,13 @@
     </div>
   <% end %>
 
+  <div class="field">
+    <%= form.check_box :privacy_policy_accepted, required: true %>
+    <%= form.label :privacy_policy_accepted do %>
+      <%= t('user.form.privacy_policy_label', privacy_policy_link: link_to(t('user.form.privacy_policy_link'), privacy_policy_path, target: "_blank", rel: "noopener noreferrer")).html_safe %>
+    <% end %>
+  </div>
+
   <div>
     <%= form.submit "Sign Up" %>
   </div>

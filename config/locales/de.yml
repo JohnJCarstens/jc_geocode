@@ -4,6 +4,10 @@ de:
     signout: "Abmelden"
     signup: "Registrieren"
 
+  footer:
+    imprint: "Impressum"
+    privacy_policy: "Datenschutzerklärung"
+
   user:
     account_information: "Kontoinformationen"
     email: "E-Mail"
@@ -29,6 +33,9 @@ de:
     messages:
       account_created: "Konto erfolgreich erstellt. Bitte melden Sie sich an."
       already_signed_in: "Sie sind bereits angemeldet."
+    form:
+      privacy_policy_label: "Ich akzeptiere die %{privacy_policy_link}"
+      privacy_policy_link: "Datenschutzerklärung"
 
   address:
     edit:
@@ -117,3 +124,111 @@ de:
       words_connector: ", "
       two_words_connector: " und "
       last_word_connector: " und "
+
+  date:
+    formats:
+      default: "%d.%m.%Y"
+      short: "%d. %b"
+      long: "%A, %d. %B %Y"
+
+  pages:
+    imprint:
+      title: "Impressum"
+      information_according_to: "Angaben gemäß § 5 TMG"
+      contact: "Kontakt"
+      phone: "Telefon"
+      email: "E-Mail"
+      represented_by: "Vertreten durch"
+      register_entry: "Registereintrag"
+      register: "Eintragung im Register"
+      register_court: "Registergericht"
+      register_number: "Registernummer"
+      vat_id: "Umsatzsteuer-ID"
+      vat_id_number: "Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG"
+      tax_number: "Steuernummer"
+      responsible_for_content: "Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV"
+      responsible_according_to: "Verantwortlich nach § 55 Abs. 2 RStV"
+      dispute_resolution: "Streitschlichtung"
+      eu_dispute_resolution_text: "Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:"
+      consumer_arbitration_text: "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+    privacy:
+      title: "Datenschutzerklärung"
+      
+      overview:
+        title: "1. Datenschutz auf einen Blick"
+        intro: "Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie unsere Website besuchen und unseren Service nutzen."
+      
+      controller:
+        title: "2. Verantwortliche Stelle"
+        responsible: "Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:"
+        email: "E-Mail"
+        phone: "Telefon"
+      
+      data_collection:
+        title: "3. Datenerfassung"
+        what_data:
+          description: "Wir erfassen und verarbeiten folgende personenbezogene Daten:"
+        email: "E-Mail-Adresse"
+        email_desc: "Ihre E-Mail-Adresse zur Erstellung und Verwaltung Ihres Benutzerkontos sowie zur Kommunikation mit Ihnen."
+        address: "Adressdaten"
+        address_desc: "Von Ihnen eingegebene Adressen zur Bereitstellung unserer Geolokalisierungsdienste."
+        how_collected:
+          title: "Wie erfassen wir Ihre Daten?"
+          description: "Ihre Daten werden erfasst, indem Sie uns diese mitteilen. Dies können z.B. Daten sein, die Sie in ein Kontaktformular oder bei der Registrierung eingeben."
+        purpose:
+          title: "Wofür nutzen wir Ihre Daten?"
+          description: "Die Daten werden erfasst, um unseren Service bereitzustellen, insbesondere um Ihre eingegebenen Adressen zu geolokalisieren und auf Karten darzustellen."
+      
+      third_party:
+        title: "4. Weitergabe an Dritte"
+        intro: "Zur Bereitstellung unserer Geolokalisierungsdienste geben wir Ihre Adressdaten an folgende Drittanbieter weiter:"
+        esri:
+          title: "Esri (ArcGIS)"
+          description: "Wir nutzen die Geocoding-Dienste von Esri Inc. zur Umwandlung von Adressen in geografische Koordinaten. Die von Ihnen eingegebenen Adressen werden an Esri-Server übermittelt."
+          provider: "Anbieter:"
+        osm:
+          title: "OpenStreetMap"
+          description: "Wir nutzen OpenStreetMap-Dienste zur Geolokalisierung und Kartendarstellung. Die von Ihnen eingegebenen Adressen werden zur Geocodierung an OpenStreetMap-Server übermittelt."
+          provider: "Anbieter:"
+        more_info: "Weitere Informationen"
+        legal_basis: "Die Weitergabe erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) oder zur Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)."
+      
+      legal_basis:
+        title: "5. Rechtsgrundlage"
+        description: "Die Verarbeitung Ihrer personenbezogenen Daten erfolgt auf folgenden Rechtsgrundlagen:"
+        consent:
+          title: "Einwilligung"
+          description: "Wenn Sie uns Ihre ausdrückliche Einwilligung zur Verarbeitung gegeben haben."
+        contract:
+          title: "Vertragserfüllung"
+          description: "Zur Erfüllung eines Vertrags oder vorvertraglicher Maßnahmen."
+        legitimate:
+          title: "Berechtigtes Interesse"
+          description: "Zur Wahrung unserer berechtigten Interessen, sofern nicht Ihre Interessen überwiegen."
+      
+      storage:
+        title: "6. Speicherdauer"
+        description: "Wir speichern Ihre personenbezogenen Daten nur so lange, wie dies für die Bereitstellung unserer Dienste erforderlich ist oder gesetzliche Aufbewahrungsfristen bestehen. Nach Löschung Ihres Accounts werden Ihre Daten unverzüglich gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen."
+      
+      rights:
+        title: "7. Ihre Rechte"
+        intro: "Sie haben folgende Rechte bezüglich Ihrer personenbezogenen Daten:"
+        access: "Recht auf Auskunft"
+        rectification: "Recht auf Berichtigung"
+        erasure: "Recht auf Löschung"
+        restriction: "Recht auf Einschränkung der Verarbeitung"
+        portability: "Recht auf Datenübertragbarkeit"
+        objection: "Recht auf Widerspruch"
+        complaint: "Recht auf Beschwerde bei einer Aufsichtsbehörde"
+        contact: "Um Ihre Rechte auszuüben, kontaktieren Sie uns bitte unter den oben angegebenen Kontaktdaten."
+      
+      cookies:
+        title: "8. Cookies"
+        description: "Unsere Website verwendet Cookies. Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden."
+        session: "Wir verwenden ausschließlich technisch notwendige Session-Cookies zur Bereitstellung unserer Dienste. Diese werden nach Ende Ihrer Browser-Sitzung automatisch gelöscht."
+      
+      changes:
+        title: "9. Änderungen dieser Datenschutzerklärung"
+        description: "Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen in der Datenschutzerklärung umzusetzen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung."
+      
+      last_updated: "Stand"

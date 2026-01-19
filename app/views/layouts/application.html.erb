@@ -64,5 +64,13 @@
     <main>
       <%= yield %>
     </main>  
+    
+    <footer>
+      <hr>
+        <small>
+          <%= link_to t('footer.imprint'), imprint_path %> | 
+          <%= link_to t('footer.privacy_policy'), privacy_policy_path %>
+        </small>
+    </footer>
   </body>
 </html>

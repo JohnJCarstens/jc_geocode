@@ -23,4 +23,7 @@ Rails.application.routes.draw do
       post :geocode
     end
   end
+
+  get "imprint" => "pages#imprint", as: :imprint
+  get "privacy_policy" => "pages#privacy_policy", as: :privacy_policy
 end

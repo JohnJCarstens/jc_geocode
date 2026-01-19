@@ -33,6 +33,10 @@ en:
     signout: "Sign Out"
     signup: "Sign Up"
 
+  footer:
+    imprint: "Imprint"
+    privacy_policy: "Privacy Policy"
+
   user:
     account_information: "Account Information"
     email: "Email"
@@ -58,6 +62,9 @@ en:
     messages:
       account_created: "Account created successfully. Please sign in."
       already_signed_in: "You are already signed in."
+    form:
+      privacy_policy_label: "I accept the %{privacy_policy_link}"
+      privacy_policy_link: "Privacy Policy"
 
   address:
     edit:
@@ -108,3 +115,105 @@ en:
         email_address: "Email address"
         password: "Password"
         password_confirmation: "Password confirmation"
+
+  pages:
+    imprint:
+      title: "Imprint"
+      information_according_to: "Information according to § 5 TMG"
+      contact: "Contact"
+      phone: "Phone"
+      email: "Email"
+      represented_by: "Represented by"
+      register_entry: "Register Entry"
+      register: "Registration in"
+      register_court: "Register Court"
+      register_number: "Registration Number"
+      vat_id: "VAT ID"
+      vat_id_number: "VAT identification number according to § 27a UStG"
+      tax_number: "Tax Number"
+      responsible_for_content: "Responsible for content according to § 55 para. 2 RStV"
+      responsible_according_to: "Responsible according to § 55 para. 2 RStV"
+      dispute_resolution: "Dispute Resolution"
+      eu_dispute_resolution_text: "The European Commission provides a platform for online dispute resolution (OS):"
+      consumer_arbitration_text: "We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board."
+    privacy:
+      title: "Privacy Policy"
+      
+      overview:
+        title: "1. Privacy at a Glance"
+        intro: "The following information provides a simple overview of what happens to your personal data when you visit our website and use our service."
+      
+      controller:
+        title: "2. Data Controller"
+        responsible: "The data controller for data processing on this website is:"
+        email: "Email"
+        phone: "Phone"
+      
+      data_collection:
+        title: "3. Data Collection"
+        what_data:
+          description: "We collect and process the following personal data:"
+        email: "Email Address"
+        email_desc: "Your email address for creating and managing your user account and for communicating with you."
+        address: "Address Data"
+        address_desc: "Addresses you enter to provide our geolocation services."
+        how_collected:
+          title: "How do we collect your data?"
+          description: "Your data is collected when you provide it to us. This may be data you enter in a contact form or during registration."
+        purpose:
+          title: "What do we use your data for?"
+          description: "The data is collected to provide our service, particularly to geolocate the addresses you enter and display them on maps."
+      
+      third_party:
+        title: "4. Sharing with Third Parties"
+        intro: "To provide our geolocation services, we share your address data with the following third-party providers:"
+        esri:
+          title: "Esri (ArcGIS)"
+          description: "We use geocoding services from Esri Inc. to convert addresses into geographic coordinates. The addresses you enter are transmitted to Esri servers."
+          provider: "Provider:"
+        osm:
+          title: "OpenStreetMap"
+          description: "We use OpenStreetMap services for geolocation and map display. The addresses you enter are transmitted to OpenStreetMap servers for geocoding."
+          provider: "Provider:"
+        more_info: "More information"
+        legal_basis: "Data sharing is based on your consent (Art. 6 para. 1 lit. a GDPR) or for contract fulfillment (Art. 6 para. 1 lit. b GDPR)."
+      
+      legal_basis:
+        title: "5. Legal Basis"
+        description: "The processing of your personal data is based on the following legal grounds:"
+        consent:
+          title: "Consent"
+          description: "When you have given us your explicit consent for processing."
+        contract:
+          title: "Contract Fulfillment"
+          description: "To fulfill a contract or pre-contractual measures."
+        legitimate:
+          title: "Legitimate Interest"
+          description: "To protect our legitimate interests, provided your interests do not override them."
+      
+      storage:
+        title: "6. Storage Period"
+        description: "We store your personal data only as long as necessary to provide our services or as required by legal retention periods. After deletion of your account, your data will be deleted immediately unless there are legal retention obligations."
+      
+      rights:
+        title: "7. Your Rights"
+        intro: "You have the following rights regarding your personal data:"
+        access: "Right to access"
+        rectification: "Right to rectification"
+        erasure: "Right to erasure"
+        restriction: "Right to restriction of processing"
+        portability: "Right to data portability"
+        objection: "Right to object"
+        complaint: "Right to lodge a complaint with a supervisory authority"
+        contact: "To exercise your rights, please contact us using the contact details provided above."
+      
+      cookies:
+        title: "8. Cookies"
+        description: "Our website uses cookies. Cookies are small text files stored on your device."
+        session: "We use only technically necessary session cookies to provide our services. These are automatically deleted at the end of your browser session."
+           
+      changes:
+        title: "9. Changes to this Privacy Policy"
+        description: "We reserve the right to amend this privacy policy to ensure it always complies with current legal requirements or to implement changes to our services in the privacy policy. Your next visit will be subject to the new privacy policy."
+      
+      last_updated: "Last updated"

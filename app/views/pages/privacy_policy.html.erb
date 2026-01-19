@@ -1,0 +1,106 @@
+<article>
+  <h1><%= t('pages.privacy.title') %></h1>
+  
+  <section>
+    <h2><%= t('pages.privacy.overview.title') %></h2>
+    <p><%= t('pages.privacy.overview.intro') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.controller.title') %></h2>
+    <p>
+      <%= t('pages.privacy.controller.responsible') %><br>
+      Musterfirma GmbH<br>
+      Musterstraße 22<br>
+      123456 Musterstadt<br>
+      Deutschland
+    </p>
+    <p>
+      <strong><%= t('pages.privacy.controller.email') %>:</strong> max@musterfirma.de<br>
+      <strong><%= t('pages.privacy.controller.phone') %>:</strong> 0123 / 456 789
+    </p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.data_collection.title') %></h2>
+    
+    <p><%= t('pages.privacy.data_collection.what_data.description') %></p>
+    
+    <ul>
+      <li><strong><%= t('pages.privacy.data_collection.email') %>:</strong> <%= t('pages.privacy.data_collection.email_desc') %></li>
+      <li><strong><%= t('pages.privacy.data_collection.address') %>:</strong> <%= t('pages.privacy.data_collection.address_desc') %></li>
+    </ul>
+
+    <h3><%= t('pages.privacy.data_collection.how_collected.title') %></h3>
+    <p><%= t('pages.privacy.data_collection.how_collected.description') %></p>
+
+    <h3><%= t('pages.privacy.data_collection.purpose.title') %></h3>
+    <p><%= t('pages.privacy.data_collection.purpose.description') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.third_party.title') %></h2>
+    <p><%= t('pages.privacy.third_party.intro') %></p>
+
+    <h3><%= t('pages.privacy.third_party.esri.title') %></h3>
+    <p><%= t('pages.privacy.third_party.esri.description') %></p>
+    <p>
+      <%= t('pages.privacy.third_party.esri.provider') %> Esri Inc., 380 New York Street, Redlands, CA 92373, USA<br>
+      <%= t('pages.privacy.third_party.more_info') %>: <a href="https://www.esri.com/en-us/privacy/overview" target="_blank" rel="noopener noreferrer">https://www.esri.com/en-us/privacy/overview</a>
+    </p>
+
+    <h3><%= t('pages.privacy.third_party.osm.title') %></h3>
+    <p><%= t('pages.privacy.third_party.osm.description') %></p>
+    <p>
+      <%= t('pages.privacy.third_party.osm.provider') %> OpenStreetMap Foundation<br>
+      <%= t('pages.privacy.third_party.more_info') %>: <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">https://wiki.osmfoundation.org/wiki/Privacy_Policy</a>
+    </p>
+
+    <p><%= t('pages.privacy.third_party.legal_basis') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.legal_basis.title') %></h2>
+    <p><%= t('pages.privacy.legal_basis.description') %></p>
+    <ul>
+      <li><strong><%= t('pages.privacy.legal_basis.consent.title') %> (Art. 6 para. 1 lit. a GDPR):</strong> <%= t('pages.privacy.legal_basis.consent.description') %></li>
+      <li><strong><%= t('pages.privacy.legal_basis.contract.title') %> (Art. 6 para. 1 lit. b GDPR):</strong> <%= t('pages.privacy.legal_basis.contract.description') %></li>
+      <li><strong><%= t('pages.privacy.legal_basis.legitimate.title') %> (Art. 6 para. 1 lit. f GDPR):</strong> <%= t('pages.privacy.legal_basis.legitimate.description') %></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.storage.title') %></h2>
+    <p><%= t('pages.privacy.storage.description') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.rights.title') %></h2>
+    <p><%= t('pages.privacy.rights.intro') %></p>
+    <ul>
+      <li><strong><%= t('pages.privacy.rights.access') %> (Art. 15 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.rectification') %> (Art. 16 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.erasure') %> (Art. 17 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.restriction') %> (Art. 18 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.portability') %> (Art. 20 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.objection') %> (Art. 21 GDPR)</strong></li>
+      <li><strong><%= t('pages.privacy.rights.complaint') %></strong></li>
+    </ul>
+    <p><%= t('pages.privacy.rights.contact') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.cookies.title') %></h2>
+    <p><%= t('pages.privacy.cookies.description') %></p>
+    <p><%= t('pages.privacy.cookies.session') %></p>
+  </section>
+
+  <section>
+    <h2><%= t('pages.privacy.changes.title') %></h2>
+    <p><%= t('pages.privacy.changes.description') %></p>
+  </section>
+
+  <section>
+    <p><em><%= t('pages.privacy.last_updated') %>: <%= l(Date.today) %></em></p>
+  </section>
+</article>
