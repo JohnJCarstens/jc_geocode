@@ -1,0 +1,24 @@
+services:
+  db:
+    image: postgres:16
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-password}
+    
+  web:
+    build: .
+    command: bash -c "bundle install && bin/rails db:prepare && bin/rails server -b 0.0.0.0"
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/rails
+      - bundle:/usr/local/bundle
+    environment:
+      - DATABASE_URL=postgres://postgres:${POSTGRES_PASSWORD:-password}@db/${POSTGRES_DB:-jc_geocode}
+    depends_on:
+      - db
+
+volumes:
+  postgres:
+  bundle:

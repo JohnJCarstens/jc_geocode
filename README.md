@@ -1,24 +1,26 @@
-# README
+# JC Geocode
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This application allows users to sign up with their email, password, and an address. Upon signing up, the app geocodes the provided address and displays additional information about the location.
 
-Things you may want to cover:
+## Running the Application
 
-* Ruby version
+### Using Docker
 
-* System dependencies
+1. Ensure Docker and Docker Compose are installed.
+2. Optional: Create a `.env` file in the root directory with the following content:
+   ```
+   POSTGRES_PASSWORD=<password>
+   POSTGRES_DB=<database_name>
+   ```
+3. Run `docker compose up` to start the application.
 
-* Configuration
+### Running as a Rails 8 App
 
-* Database creation
+1. Ensure Ruby and Rails 8 are installed.
+2. Install dependencies: `bundle install`
+3. Set up the database: `rails db:create db:migrate`
+4. Start the server: `rails server`
 
-* Database initialization
+## Attribution
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+This app uses geodata provided by [OpenStreetMap](https://www.openstreetmap.org/) and [Esri](https://www.esri.com/).

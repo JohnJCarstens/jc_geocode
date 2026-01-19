@@ -54,6 +54,11 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
+group :production do
+  # Use PostgreSQL as the database for Active Record
+  gem "pg", ">= 1.1"
+end
+
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
