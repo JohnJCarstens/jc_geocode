@@ -1,10 +1,10 @@
 <section>
   <% if address.geocoding_in_progress? %>
     <div>
-      <p>Geocoding is currently in progress for this address. Please check back later.</p>
+      <p><%= t "user.geocoding.in_progress" %></p>
     </div>
   <% elsif address.geocoded? %>
-    <h2>Geocoding Information</h2>
+    <h2><%= t "user.geocoding_information.geocoding_information" %></h2>
     <ul style="list-style-type: none;">
       <li><strong><%= t "user.geocoding_information.latitude" %>:</strong> <%= address.geocoding_result.latitude %></li>
       <li><strong><%= t "user.geocoding_information.longitude" %>:</strong> <%= address.geocoding_result.longitude %></li>

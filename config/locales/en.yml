@@ -47,6 +47,7 @@ en:
       formatted_address: "Formatted Address"
       country: "Country"
       state: "State"
+      geocode_address: "Geocode Address"
     geocoding:
       in_progress: "Geocoding is currently in progress for this address. Please check back later."
       failed: "Geocoding failed for this address. Please try again later."
@@ -85,6 +86,17 @@ en:
       password_reset: "Password has been reset."
       password_no_match: "Passwords did not match."
       password_reset_link_invalid: "Password reset link is invalid or has expired."
+    new:
+      title: "Forgot your password?"
+      placeholder:
+        email: "Enter your email address"
+      submit_button: "Email reset instructions"
+    edit:
+      title: "Update your password"
+      placeholder:
+        password: "Enter new password"
+        password_confirmation: "Repeat new password"
+      submit_button: "Save"
 
   helpers:
     label:
