@@ -26,6 +26,7 @@ class AddressesController < ApplicationController
 
   def set_address
     @address = Address.find params[:id]
+    # Ensure user can only access their own address
     if @address.user != Current.user
       redirect_to root_path, alert: t("address.messages.unauthorized")
     end
