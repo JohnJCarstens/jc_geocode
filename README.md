@@ -12,7 +12,8 @@ This application allows users to sign up with their email, password, and an addr
    POSTGRES_PASSWORD=<password>
    POSTGRES_DB=<database_name>
    ```
-3. Run `docker compose up` to start the application.
+3. Run `docker compose run --rm web bin/rails credentials:edit` to generate rails secrets
+4. Run `docker compose up` to start the application.
 
 ### Running as a Rails 8 App
 
