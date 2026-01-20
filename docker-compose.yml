@@ -14,10 +14,22 @@ services:
     volumes:
       - .:/rails
       - bundle:/usr/local/bundle
+      - /rails/public/assets
     environment:
       - DATABASE_URL=postgres://postgres:${POSTGRES_PASSWORD:-password}@db/${POSTGRES_DB:-jc_geocode}
     depends_on:
       - db
+
+  worker:
+      build: .
+      command: bundle exec rails solid_queue:start
+      volumes:
+        - .:/rails
+      environment:
+        - DATABASE_URL=postgres://postgres:${POSTGRES_PASSWORD:-password}@db/${POSTGRES_DB:-jc_geocode}
+      depends_on:
+        - db
+        - web
 
 volumes:
   postgres:
